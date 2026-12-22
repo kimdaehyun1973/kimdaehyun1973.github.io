@@ -1145,6 +1145,7 @@
       showError('연락처는 이메일 주소 또는 전화번호 형식으로 적어 주세요.', contactEl);
       return null;
     }
+    clearInvalid();
     clearError();
     return { type: type, when: whenEl.value.trim(), summary: summary, status: statusEl.value, contact: contact };
   }
