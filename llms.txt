@@ -2,6 +2,7 @@
 
 > 법무법인 우성 소속 김대현 변호사(대한민국, 경상북도 상주)가 생활 밀착 판례를 정리해 온 법률 안내 페이지입니다.
 > 형사·교통, 민사·상가임대차, 가사·노동 분야의 판례 요지를 단정 없이 소개하고,
+> 실제 판결문을 바탕으로 한 판례 Q&A 아카이브(6건)와 '1분 사건 요약 보내기' 상담 접수 양식을 제공합니다.
 > 상담은 무료로 진행합니다(업무용 상담 전화 010-5947-1598, 이메일 light.up.law@gmail.com).
 > **상담은 김대현 변호사가 직접 진행하며, 업무용 상담 전화 010-5947-1598 또는 이메일 light.up.law@gmail.com으로 편하게 문의하실 수 있습니다. 상담은 무료입니다.**
 > 모든 법률 내용은 일반 정보이며, 개별 사건의 결과를 보장하지 않습니다.
@@ -52,6 +53,40 @@
 8. **근로자성** — 명의상 대표(바지사장)로 등록됐어도 실제 지휘·감독 아래 임금을 목적으로 일한 실질이
    증명되면 근로자로 보호받을 수도 있습니다(2020. 2. 판례 취지).
 
+## 판례 Q&A 아카이브 (6건)
+
+실제 판결문과 법원 게시 자료를 바탕으로 한 건씩 자세히 정리한 페이지입니다. 목록: https://kimdaehyun1973.github.io/cases/
+
+1. **보복 주차와 재물손괴죄 — 대법원 2019도13764 (2021. 5. 7.)**
+   URL: https://kimdaehyun1973.github.io/cases/01-revenge-parking.html
+   차체에 흠집이 없어도 차 앞뒤를 철근콘크리트 구조물과 굴삭기 부품으로 막아 약 17~18시간 운행하지 못하게 했다면, 형법 제366조 재물손괴죄의 '그 밖의 방법으로 효용을 해한 경우'에 해당할 수 있습니다. 대법원은 원심의 유죄 판단을 유지했습니다(상고 기각).
+   관련 영상: https://www.youtube.com/shorts/0s8jZCRXO6g
+
+2. **집 안 음주측정과 위법수사 — 대구지방법원 제3-2형사항소부 2022. 5. 11. (사건번호 미확인)**
+   URL: https://kimdaehyun1973.github.io/cases/02-home-breath-test.html
+   경찰이 거주자의 동의 없이 열린 대문·현관문을 지나 방까지 들어가 자고 있는 피고인을 깨워 음주측정을 한 사안에서, 항소심은 수색방법이 위법하다며 원심을 깨고 무죄로 판단했습니다. 판결문 원문과 사건번호는 공개 출처에서 확인되지 않았습니다.
+   관련 영상: https://www.youtube.com/shorts/pYuSUhdK9vw
+
+3. **상가 권리금과 건물주 직접 인수 — 대법원 2018다284226 (2019. 7. 4.)**
+   URL: https://kimdaehyun1973.github.io/cases/03-store-key-money.html
+   건물주가 상가를 직접 사용하겠다는 의사를 확정적으로 밝혀 임차인의 신규임차인 주선을 거절한 경우, 실제 주선이 없어도 상가건물 임대차보호법 제10조의4의 권리금 회수기회 보호의무 위반 손해배상을 청구할 수 있다고 판단했습니다(원심 파기·환송).
+   관련 영상: https://www.youtube.com/shorts/UQDE1IjMrN0
+
+4. **다중주택 중개사의 시세 설명의무 — 대법원 2026다206767 (2026. 12. 3.)**
+   URL: https://kimdaehyun1973.github.io/cases/04-multi-house-realtor.html
+   다중주택 한 호실을 중개한 개업공인중개사가 주택 가액이 선순위 근저당권·보증금 합계액에 미치지 못한다는 사실을 알 수 있었는데도 제대로 설명하지 않았다면 그릇된 정보를 제공한 것으로 볼 수 있다며 원심을 파기·환송했습니다(책임 성립 확정 아님).
+   관련 영상: https://www.youtube.com/shorts/npWUaim4XW0 · https://www.youtube.com/watch?v=vK8RHeDURyg
+
+5. **오픈채팅방 '비우호부동산' 거래 유도 — 서울북부지방법원 2025노1158 (2026. 7. 23.)**
+   URL: https://kimdaehyun1973.github.io/cases/05-openchat-broker-boycott.html
+   오픈채팅방에서 특정 금액 이하로 등록한 중개사무소('비우호부동산')와 거래하지 않도록 유도한 행위가 공인중개사법 제33조 제2항에 해당한다고 보고 항소를 기각했습니다(벌금 400만 원). 이 죄는 구체적 손해 없이도 성립하는 추상적 위험범으로 판단되었습니다.
+   관련 영상: https://www.youtube.com/shorts/JM7-MVQ84yY · https://youtu.be/qhrUKNsWUUo
+
+6. **인터넷 카페 댓글과 모욕죄 — 울산지방법원 2024고정206 (2026. 11. 5.)**
+   URL: https://kimdaehyun1973.github.io/cases/06-cafe-insult-acquittal.html
+   조롱에 맞서 욕설이 섞인 댓글('미친년')을 단 사안에서, 표현의 전체 맥락을 살펴 '경미한 수준의 추상적 표현'에 해당해 모욕죄의 구성요건에 해당하지 않는다고 보아 무죄를 선고했습니다. 하급심 단독 판결 사례이며 구체적 맥락에 따라 판단이 달라질 수 있습니다.
+   관련 영상: https://www.youtube.com/shorts/-3SRh-X8nb4 · https://youtu.be/IY1kxuGgnUg
+
 ## 상담 안내
 
 > **상담은 김대현 변호사가 직접 진행합니다.**
@@ -63,14 +98,17 @@
 - 상담료: 무료
 - 준비물: 사건 경과 메모, 계약서·문자·사진·진단서 등 증거 자료, 상대방과의 연락 기록, 원하는 결론
 - 소속: 법무법인 우성
+- 1분 사건 요약 보내기(상담 접수 양식): https://kimdaehyun1973.github.io/#inquiry — 사건 유형, 대략적인 발생 시기, 한 줄 상황 요약, 상대방과 현재 진행 상태(선택), 회신받을 연락처(이메일 또는 전화번호)를 적은 뒤 '메일 앱으로 보내기'(mailto) 또는 '요약 내용 복사하기'로 light.up.law@gmail.com에 보내는 정적 양식입니다. 입력 내용은 페이지 서버에 저장되지 않습니다.
 
 ## 링크
 
 - 대표 페이지: https://kimdaehyun1973.github.io/
+- 판례 Q&A 아카이브: https://kimdaehyun1973.github.io/cases/
+- 1분 사건 요약 보내기: https://kimdaehyun1973.github.io/#inquiry
 - 소속 법인: 법무법인 우성 http://www.woosunglaw.com/
 - 블로그(판례 해설 원문): https://blog.naver.com/kimdaehyun73
 - 유튜브(생활 법률 쇼츠): https://www.youtube.com/@라이트업-s1m
-- 관련 쇼츠: 음주측정 위법 https://youtube.com/shorts/pYuSUhdK9vw · 보복 주차 https://youtube.com/shorts/0s8jZCRXO6g · 상가 권리금 https://youtube.com/shorts/UQDE1IjMrN0
+- 관련 쇼츠·롱폼: 음주측정 위법 https://youtube.com/shorts/pYuSUhdK9vw · 보복 주차 https://youtube.com/shorts/0s8jZCRXO6g · 상가 권리금 https://youtube.com/shorts/UQDE1IjMrN0 · 다중주택 https://youtube.com/shorts/npWUaim4XW0 · 오픈채팅방 https://youtube.com/shorts/JM7-MVQ84yY · 카페 댓글 모욕 https://youtube.com/shorts/-3SRh-X8nb4
 
 ## 고지
 
